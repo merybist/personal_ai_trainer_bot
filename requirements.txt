@@ -1,0 +1,11 @@
+aiogram
+asyncpg
+redis
+anthropic
+apscheduler
+Pillow
+aiohttp
+python-dotenv
+pytz
+pydantic
+pydantic-settings

@@ -1,0 +1,80 @@
+# ========================
+# 🔐 Secrets
+# ========================
+.env
+.env.*
+!.env.example
+
+# ========================
+# 🐍 Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+pip-wheel-metadata/
+.installed.cfg
+lib/
+lib64/
+
+# ========================
+# 📦 Virtual environments
+# ========================
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# ========================
+# 📋 Logs
+# ========================
+logs/
+*.log
+*.log.*
+
+# ========================
+# 🐳 Docker
+# ========================
+docker-compose.override.yml
+
+# ========================
+# 🗄 Database
+# ========================
+*.sqlite3
+*.db
+postgres_data/
+
+# ========================
+# 💻 IDE / editors
+# ========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ========================
+# 🧪 Tests
+# ========================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+node_modules
+.sql
+supabase
+package-lock.json
+package.json
